@@ -16,7 +16,7 @@ class Solution {
                     temp[v]=Math.min(temp[v],dist[u]+price);
                 }
             }
-                            dist=temp;
+            dist=temp;
 
         }
         return dist[dst]==Integer.MAX_VALUE?-1:dist[dst];
