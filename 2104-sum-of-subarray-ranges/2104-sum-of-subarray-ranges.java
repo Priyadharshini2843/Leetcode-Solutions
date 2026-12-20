@@ -13,6 +13,6 @@ class Solution {
             }
 
         }
-        return (long)sum;
+        return sum;
     }
 }
